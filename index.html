@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rigged Race (Ch. 1–2) — Vocabulary Match (Assessed)</title>
+<style>
+  :root{--bg:#0b1220;--text:#e8eefc;--muted:#b7c4e6;--line:rgba(255,255,255,.12);--accent:#6aa3ff;--good:#4bd37b;--bad:#ff6b6b;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Century Gothic",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--text);
+    background:radial-gradient(1200px 800px at 15% 10%, #1a2b66 0%, rgba(26,43,102,0) 55%),
+               radial-gradient(1200px 800px at 85% 15%, #2d1a66 0%, rgba(45,26,102,0) 55%),var(--bg);}
+  header{position:sticky;top:0;z-index:20;background:linear-gradient(to bottom, rgba(11,18,32,.92), rgba(11,18,32,.65));
+    backdrop-filter: blur(10px);border-bottom:1px solid var(--line);}
+  .wrap{max-width:1100px;margin:0 auto;padding:14px 16px}
+  .top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+  h1{margin:0;font-size:18px}
+  .sub{color:var(--muted);font-size:13px;margin-top:3px}
+  .pillrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .pill{display:flex;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.05);color:var(--muted);font-size:13px;}
+  .pill input{width:150px;max-width:45vw;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.15);color:var(--text);outline:none;}
+  .pill input:focus{border-color:rgba(106,163,255,.55);box-shadow:0 0 0 3px rgba(106,163,255,.12)}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .tab{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);padding:8px 10px;border-radius:12px;cursor:pointer;font-size:13px;}
+  .tab[aria-current="true"]{background:rgba(106,163,255,.16);color:var(--text);border-color:rgba(106,163,255,.35)}
+  main{padding:18px 16px 96px}
+  .panel{max-width:1100px;margin:0 auto;border:1px solid var(--line);border-radius:18px;background:linear-gradient(to bottom, rgba(255,255,255,.06), rgba(255,255,255,.03));
+    box-shadow:0 10px 30px rgba(0,0,0,.25);padding:16px;}
+  .page{display:none}
+  .page.active{display:block}
+  h2{margin:0 0 10px 0;font-size:18px}
+  .hint{margin:0 0 14px 0;color:var(--muted);font-size:13px;line-height:1.35}
+  .termGrid{display:grid;grid-template-columns:repeat(5, 1fr);gap:10px;}
+  @media (max-width:900px){.termGrid{grid-template-columns:repeat(2, 1fr)}}
+  .termTile{border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.12);padding:10px;min-height:118px;display:flex;flex-direction:column;gap:10px;}
+  .termTitle{font-weight:700;display:flex;align-items:center;gap:8px;font-size:14px;}
+  .tileMark{margin-left:auto;font-weight:900}
+  .tileMark.good{color:var(--good)}
+  .tileMark.bad{color:var(--bad)}
+  .drop{flex:1;border:1px dashed rgba(255,255,255,.18);border-radius:14px;background:rgba(0,0,0,.10);padding:10px;min-height:56px;}
+  .drop.over{outline:3px solid rgba(106,163,255,.22);border-color:rgba(106,163,255,.45)}
+  .placeholder{color:var(--muted);font-size:12px}
+  .bank{margin-top:12px;border:1px dashed rgba(255,255,255,.18);border-radius:16px;background:rgba(0,0,0,.12);padding:12px;}
+  .bankTop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .bankTop span{color:var(--muted);font-size:13px}
+  .chipBtn{border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--muted);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;}
+  .defs{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  .card{user-select:none;cursor:grab;border:1px solid rgba(255,255,255,.14);background:linear-gradient(to bottom, rgba(255,255,255,.08), rgba(255,255,255,.03));
+    border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.25;max-width:340px;}
+  .card:active{cursor:grabbing}
+  .resultBar{margin-top:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:13px;}
+  .badge{border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:6px 10px;color:var(--text);font-weight:700;}
+  .badge.good{border-color:rgba(75,211,123,.35);background:rgba(75,211,123,.12)}
+  .badge.bad{border-color:rgba(255,107,107,.35);background:rgba(255,107,107,.12)}
+  .navBar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:linear-gradient(to top, rgba(11,18,32,.96), rgba(11,18,32,.55));
+    backdrop-filter: blur(10px);border-top:1px solid var(--line);}
+  .navWrap{max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+  .btn{border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);padding:10px 14px;border-radius:14px;cursor:pointer;font-weight:700;}
+  .btn.primary{border-color:rgba(106,163,255,.45);background:rgba(106,163,255,.18)}
+  .btn.ghost{color:var(--muted)}
+  .saved{color:var(--good);font-weight:900}
+  .mini{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<form name="rigged-race-vocab-match-assessed" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="rigged-race-vocab-match-assessed" />
+  <input type="hidden" name="payload" id="payload" value="" />
+
+  <input type="hidden" name="total_correct" id="total_correct" value="" />
+  <input type="hidden" name="total_incorrect" id="total_incorrect" value="" />
+  <input type="hidden" name="total_blank" id="total_blank" value="" />
+  <input type="hidden" name="percent" id="percent" value="" />
+
+  <div id="perItemHidden"></div>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Rigged Race (Ch. 1–2) — Vocabulary Match</h1>
+        <div class="sub">When you submit, it saves: totals + percent + each question marked (correct/incorrect/blank) to Netlify.</div>
+      </div>
+      <div class="pillrow">
+        <div class="pill">🆔 Student <input id="studentId" name="studentId" placeholder="e.g., 109-14" /></div>
+        <div class="pill">📅 Date <input id="workDate" name="workDate" placeholder="YYYY-MM-DD" /></div>
+        <div class="pill"><span id="saveState">💾 autosave on</span></div>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Pages">
+      <button class="tab" type="button" data-page="0" aria-current="true">Set 1</button>
+      <button class="tab" type="button" data-page="1">Set 2</button>
+      <button class="tab" type="button" data-page="2">Set 3</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="panel">
+    <section class="page active" data-page="0">
+      <h2>Set 1 (10 terms)</h2>
+      <p class="hint">Drag the definition cards into the correct term boxes.</p>
+      <div class="termGrid" id="termGrid0"></div>
+      <div class="bank">
+        <div class="bankTop">
+          <span>Definitions (drag these)</span>
+          <button class="chipBtn" type="button" onclick="resetSet(0)">Reset this set</button>
+        </div>
+        <div class="defs" id="defBank0"></div>
+      </div>
+      <div class="resultBar" id="result0"></div>
+    </section>
+
+    <section class="page" data-page="1">
+      <h2>Set 2 (10 terms)</h2>
+      <p class="hint">Drag each definition into the correct term box.</p>
+      <div class="termGrid" id="termGrid1"></div>
+      <div class="bank">
+        <div class="bankTop">
+          <span>Definitions (drag these)</span>
+          <button class="chipBtn" type="button" onclick="resetSet(1)">Reset this set</button>
+        </div>
+        <div class="defs" id="defBank1"></div>
+      </div>
+      <div class="resultBar" id="result1"></div>
+    </section>
+
+    <section class="page" data-page="2">
+      <h2>Set 3 (10 terms)</h2>
+      <p class="hint">You can submit even if some are blank (blanks are ignored in percent).</p>
+      <div class="termGrid" id="termGrid2"></div>
+      <div class="bank">
+        <div class="bankTop">
+          <span>Definitions (drag these)</span>
+          <button class="chipBtn" type="button" onclick="resetSet(2)">Reset this set</button>
+        </div>
+        <div class="defs" id="defBank2"></div>
+      </div>
+      <div class="resultBar" id="result2"></div>
+    </section>
+  </div>
+</main>
+
+<div class="navBar">
+  <div class="navWrap">
+    <div class="mini">Set <span id="pageNum">1</span> / 3 · <span id="savedMsg"><span class="saved">Saved</span></span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn ghost" type="button" onclick="prevPage()">Back</button>
+      <button class="btn primary" type="button" onclick="nextPage()">Next</button>
+      <button class="btn" type="button" onclick="submitAssessed()">Submit</button>
+    </div>
+  </div>
+</div>
+
+</form>
+
+<script>
+const SETS = [
+  [
+    {term:"🛷 snowmobile", def:"A machine that drives over snow."},
+    {term:"🌲 trail", def:"A path through the forest."},
+    {term:"🐕 dog team", def:"A group of dogs that pull together."},
+    {term:"🧰 harness", def:"Straps that fit on a dog to pull safely."},
+    {term:"🧊 frozen", def:"So cold that water turns to ice."},
+    {term:"😰 worried", def:"Feeling scared or nervous about something."},
+    {term:"🧭 direction", def:"Which way to go (left/right/forward)."},
+    {term:"🧤 mitten", def:"A warm glove for cold weather."},
+    {term:"🧑‍🤝‍🧑 team", def:"A group working together."},
+    {term:"🛑 stop", def:"To not move anymore."},
+  ],
+  [
+    {term:"⛺ vet tent", def:"A place where an animal is checked by a vet."},
+    {term:"🩺 vet", def:"A doctor for animals."},
+    {term:"😴 sleepy", def:"Feeling like you need to rest."},
+    {term:"🤕 sick", def:"Not feeling well."},
+    {term:"🧠 clue", def:"Something that helps you figure out what happened."},
+    {term:"📦 bagged", def:"Put inside a bag carefully."},
+    {term:"🚑 help", def:"To support someone who needs it."},
+    {term:"🗣️ shouted", def:"Spoke very loudly."},
+    {term:"🧊 cold", def:"Low temperature; not warm."},
+    {term:"🕵️ investigate", def:"To look closely for answers."},
+  ],
+  [
+    {term:"📣 protest", def:"To speak up because you disagree."},
+    {term:"👥 crowd", def:"A big group of people together."},
+    {term:"⚖️ fair", def:"Honest and right; not cheating."},
+    {term:"🚫 accuse", def:"To say someone did something wrong."},
+    {term:"💬 message", def:"Words someone says or writes."},
+    {term:"🧊 slippery", def:"Easy to slide on."},
+    {term:"🧍 calm", def:"Not angry or panicked."},
+    {term:"🧩 problem", def:"Something that needs to be fixed."},
+    {term:"🧾 plan", def:"Steps you decide to do next."},
+    {term:"🤝 trust", def:"Believing someone will do the right thing."},
+  ]
+];
+
+const LS_KEY = "riggedRaceVocabMatch_assessed_v1";
+const $ = (q,root=document)=>root.querySelector(q);
+const $$ = (q,root=document)=>Array.from(root.querySelectorAll(q));
+let page = 0;
+
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+
+function makeDefCard(text, setIndex){
+  const el = document.createElement("div");
+  el.className = "card";
+  el.textContent = text;
+  el.setAttribute("draggable","true");
+  el.dataset.setIndex = String(setIndex);
+  el.dataset.cardId = `s${setIndex}|def|${text}`;
+  el.addEventListener("dragstart",(e)=>{
+    e.dataTransfer.setData("text/plain", el.dataset.cardId);
+    e.dataTransfer.effectAllowed = "move";
+  });
+  return el;
+}
+
+function buildSet(setIndex){
+  const grid = $(`#termGrid${setIndex}`);
+  const bank = $(`#defBank${setIndex}`);
+  grid.innerHTML = "";
+  bank.innerHTML = "";
+  $(`#result${setIndex}`).innerHTML = "";
+
+  SETS[setIndex].forEach((item, i)=>{
+    const tile = document.createElement("div");
+    tile.className = "termTile";
+    tile.dataset.setIndex = String(setIndex);
+
+    const title = document.createElement("div");
+    title.className = "termTitle";
+    title.innerHTML = `<span>${item.term}</span><span class="tileMark" data-mark="${setIndex}-${i}"></span>`;
+    tile.appendChild(title);
+
+    const drop = document.createElement("div");
+    drop.className = "drop";
+    drop.dataset.dropId = `s${setIndex}|t${i}`;
+    drop.dataset.correct = item.def;
+    drop.dataset.term = item.term;
+    drop.innerHTML = `<span class="placeholder">Drop definition here…</span>`;
+    tile.appendChild(drop);
+
+    grid.appendChild(tile);
+  });
+
+  const defs = SETS[setIndex].map(x=>x.def);
+  shuffle(defs).forEach(defText=> bank.appendChild(makeDefCard(defText, setIndex)));
+}
+
+function enableDrops(){
+  $$(".drop").forEach(zone=>{
+    zone.addEventListener("dragover",(e)=>{ e.preventDefault(); zone.classList.add("over"); });
+    zone.addEventListener("dragleave",()=>zone.classList.remove("over"));
+    zone.addEventListener("drop",(e)=>{
+      e.preventDefault();
+      zone.classList.remove("over");
+      const cardId = e.dataTransfer.getData("text/plain");
+      const card = document.querySelector(`[data-card-id="${CSS.escape(cardId)}"]`);
+      if(!card) return;
+
+      const existing = zone.querySelector(".card");
+      if(existing && existing !== card) moveToBank(existing);
+
+      zone.querySelectorAll(".placeholder").forEach(p=>p.remove());
+      zone.appendChild(card); // move
+      saveNow();
+    });
+  });
+
+  for(let s=0;s<3;s++){
+    const bank = $(`#defBank${s}`);
+    const bankBox = bank.closest(".bank");
+    bankBox.addEventListener("dragover",(e)=>{ e.preventDefault(); bankBox.classList.add("over"); });
+    bankBox.addEventListener("dragleave",()=>bankBox.classList.remove("over"));
+    bankBox.addEventListener("drop",(e)=>{
+      e.preventDefault();
+      bankBox.classList.remove("over");
+      const cardId = e.dataTransfer.getData("text/plain");
+      const card = document.querySelector(`[data-card-id="${CSS.escape(cardId)}"]`);
+      if(!card) return;
+      bank.appendChild(card);
+      saveNow();
+    });
+  }
+}
+
+function moveToBank(card){
+  const s = Number(card.dataset.setIndex);
+  $(`#defBank${s}`).appendChild(card);
+}
+
+function setPage(n){
+  const pages = $$(".page");
+  page = Math.max(0, Math.min(pages.length-1, n));
+  pages.forEach(p=>p.classList.toggle("active", Number(p.dataset.page)===page));
+  $$(".tab").forEach(t=>t.setAttribute("aria-current", String(Number(t.dataset.page)===page)));
+  $("#pageNum").textContent = String(page+1);
+  window.scrollTo({top:0,behavior:"smooth"});
+  saveNow();
+}
+function nextPage(){ setPage(page+1); }
+function prevPage(){ setPage(page-1); }
+window.nextPage = nextPage;
+window.prevPage = prevPage;
+$$(".tab").forEach(btn=>btn.addEventListener("click",()=>setPage(Number(btn.dataset.page))));
+
+function resetSet(setIndex){
+  $$(`#termGrid${setIndex} .drop`).forEach(zone=>{
+    zone.querySelectorAll(".card").forEach(c=>moveToBank(c));
+    zone.innerHTML = `<span class="placeholder">Drop definition here…</span>`;
+  });
+  $(`#result${setIndex}`).innerHTML = "";
+  $$(`[data-mark^="${setIndex}-"]`).forEach(m=>{ m.textContent=""; m.className="tileMark"; });
+
+  const bank = $(`#defBank${setIndex}`);
+  const texts = $$(".card", bank).map(c=>c.textContent);
+  bank.innerHTML = "";
+  shuffle(texts).forEach(t=>bank.appendChild(makeDefCard(t, setIndex)));
+  saveNow();
+}
+window.resetSet = resetSet;
+
+/* ----- autosave ----- */
+let saveTimer = null;
+function markSaved(){
+  $("#savedMsg").innerHTML = `<span class="saved">Saved</span>`;
+  $("#saveState").textContent = "💾 saved";
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(()=>{ $("#saveState").textContent = "💾 autosave on"; }, 900);
+}
+
+function gatherState(){
+  const state = { v:1, studentId: $("#studentId").value||"", workDate: $("#workDate").value||"", page, answers:{} };
+  let q = 0;
+  for(let s=0;s<3;s++){
+    const zones = $$(`#termGrid${s} .drop`);
+    zones.forEach((zone)=>{
+      q++;
+      const placed = zone.querySelector(".card");
+      state.answers[`q${String(q).padStart(2,"0")}`] = {
+        term: zone.dataset.term,
+        correct: zone.dataset.correct,
+        given: placed ? placed.textContent : ""
+      };
+    });
+  }
+  return state;
+}
+
+function applyState(state){
+  if(!state || typeof state!=="object") return;
+  $("#studentId").value = state.studentId || "";
+  $("#workDate").value = state.workDate || "";
+
+  for(let s=0;s<3;s++){
+    $$(`#termGrid${s} .drop`).forEach(zone=> zone.innerHTML = `<span class="placeholder">Drop definition here…</span>`);
+  }
+  for(let s=0;s<3;s++){
+    const bank = $(`#defBank${s}`);
+    bank.innerHTML = "";
+    shuffle(SETS[s].map(x=>x.def)).forEach(t=>bank.appendChild(makeDefCard(t, s)));
+  }
+  let q = 0;
+  for(let s=0;s<3;s++){
+    const bank = $(`#defBank${s}`);
+    const zones = $$(`#termGrid${s} .drop`);
+    zones.forEach((zone)=>{
+      q++;
+      const rec = state.answers?.[`q${String(q).padStart(2,"0")}`];
+      const want = rec?.given || "";
+      if(!want) return;
+      const card = $$(".card", bank).find(c=>c.textContent===want);
+      if(card){
+        zone.querySelectorAll(".placeholder").forEach(p=>p.remove());
+        zone.appendChild(card);
+      }
+    });
+  }
+
+  if(typeof state.page === "number") page = state.page;
+}
+
+function saveNow(){
+  localStorage.setItem(LS_KEY, JSON.stringify(gatherState()));
+  markSaved();
+}
+
+function loadSaved(){
+  try{
+    const raw = localStorage.getItem(LS_KEY);
+    if(!raw) return;
+    applyState(JSON.parse(raw));
+  }catch(e){}
+}
+
+/* ----- grading fields ----- */
+function ensurePerItemHidden(){
+  const host = $("#perItemHidden");
+  if(host.childElementCount) return;
+  for(let q=1;q<=30;q++){
+    const qq = String(q).padStart(2,"0");
+    ["term","given","correct","mark"].forEach(suf=>{
+      const inp = document.createElement("input");
+      inp.type = "hidden";
+      inp.name = `q${qq}_${suf}`;
+      inp.id = `q${qq}_${suf}`;
+      host.appendChild(inp);
+    });
+  }
+}
+
+function gradeAndFillFields(){
+  ensurePerItemHidden();
+
+  for(let s=0;s<3;s++){
+    $(`#result${s}`).innerHTML = "";
+    $$(`[data-mark^="${s}-"]`).forEach(m=>{ m.textContent=""; m.className="tileMark"; });
+  }
+
+  let correct = 0, incorrect = 0, blank = 0;
+  let q = 0;
+
+  for(let s=0;s<3;s++){
+    const zones = $$(`#termGrid${s} .drop`);
+    zones.forEach((zone, i)=>{
+      q++;
+      const qq = String(q).padStart(2,"0");
+      const placed = zone.querySelector(".card");
+      const given = placed ? placed.textContent.trim() : "";
+      const corr  = zone.dataset.correct.trim();
+      const term  = zone.dataset.term;
+
+      $(`#q${qq}_term`).value = term;
+      $(`#q${qq}_correct`).value = corr;
+      $(`#q${qq}_given`).value = given;
+
+      const markEl = document.querySelector(`[data-mark="${s}-${i}"]`);
+
+      if(!given){
+        blank++;
+        $(`#q${qq}_mark`).value = "blank";
+        return;
+      }
+
+      const isRight = (given === corr);
+      if(isRight){
+        correct++;
+        $(`#q${qq}_mark`).value = "correct";
+        if(markEl){ markEl.textContent="✅"; markEl.classList.add("good"); }
+      }else{
+        incorrect++;
+        $(`#q${qq}_mark`).value = "incorrect";
+        if(markEl){ markEl.textContent="❌"; markEl.classList.add("bad"); }
+      }
+    });
+
+    const denom = correct + incorrect;
+    const pct = denom === 0 ? 0 : Math.round((correct/denom)*100);
+
+    $(`#result${s}`).innerHTML = `
+      <span class="badge good">Correct: ${correct}</span>
+      <span class="badge bad">Incorrect: ${incorrect}</span>
+      <span class="badge">Percent: ${pct}%</span>
+      <span style="color:var(--muted)">Blank: ${blank} (ignored)</span>
+    `;
+  }
+
+  const denom = correct + incorrect;
+  const pct = denom === 0 ? 0 : Math.round((correct/denom)*100);
+
+  $("#total_correct").value = String(correct);
+  $("#total_incorrect").value = String(incorrect);
+  $("#total_blank").value = String(blank);
+  $("#percent").value = String(pct);
+
+  return {correct, incorrect, blank, percent:pct};
+}
+
+function submitAssessed(){
+  const totals = gradeAndFillFields();
+  const payload = gatherState();
+  payload.totals = totals;
+  $("#payload").value = JSON.stringify(payload);
+  document.forms[0].submit();
+}
+window.submitAssessed = submitAssessed;
+
+/* ----- init ----- */
+(function init(){
+  buildSet(0); buildSet(1); buildSet(2);
+  enableDrops();
+  ensurePerItemHidden();
+
+  const d = new Date();
+  const pad = n => String(n).padStart(2,"0");
+  const iso = `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+
+  loadSaved();
+  if(!$("#workDate").value) $("#workDate").value = iso;
+
+  $("#studentId").addEventListener("input", saveNow);
+  $("#workDate").addEventListener("input", saveNow);
+
+  setPage(page);
+})();
+</script>
+
+</body>
+</html>
